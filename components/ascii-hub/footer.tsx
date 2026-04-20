@@ -28,8 +28,8 @@ const ASCII_LOGO = `
           D E V`
 
 const socialLinks = [
-  { name: "GitHub", icon: Github, href: "https://github.com" },
-  { name: "Discord", icon: DiscordIcon, href: "https://discord.gg" },
+  { name: "GitHub", icon: Github, href: "https://github.com/vandacortee-jpg" },
+  { name: "Discord", icon: DiscordIcon, href: "https://discord.gg/WMmZEvTJxq" },
   { name: "LinkedIn", icon: Linkedin, href: "https://linkedin.com" },
 ]
 

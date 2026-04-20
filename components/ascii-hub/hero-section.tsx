@@ -124,12 +124,12 @@ export function HeroSection() {
             </span>
           </a>
           <a
-            href="https://github.com"
+            href="https://github.com/vandacortee-jpg"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 border border-border px-6 py-3 font-mono text-sm text-muted-foreground transition-all duration-200 hover:border-primary hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
           >
-            Ver Repositorio
+            Ver GitHub
           </a>
         </motion.div>
 
