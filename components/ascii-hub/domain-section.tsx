@@ -60,7 +60,7 @@ export function DomainSection({ section, index }: DomainSectionProps) {
     <section id={section.id} className="relative border-b border-border">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:py-16 lg:px-8 lg:py-24">
         <div
-          className={`grid gap-8 sm:gap-12 lg:grid-cols-2 ${
+          className={`grid items-start gap-8 sm:gap-12 lg:grid-cols-2 ${
             isEven ? "" : "lg:[&>*:first-child]:order-2"
           }`}
         >
@@ -83,12 +83,14 @@ export function DomainSection({ section, index }: DomainSectionProps) {
                 </span>
               </div>
 
-              <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
-                <h2 className="font-pixel-line text-2xl font-bold tracking-tight text-foreground sm:text-3xl md:text-5xl">
+              <div className="flex min-w-0 flex-col gap-2 sm:gap-3">
+                <h2 className="font-pixel-line text-2xl font-bold tracking-tight break-words text-foreground [overflow-wrap:anywhere] sm:text-3xl md:text-5xl">
                   {section.title}
                 </h2>
                 {section.statusText && (
-                  <span className={`font-mono text-[10px] sm:text-xs ${getStatusColor()}`}>
+                  <span
+                    className={`w-fit shrink-0 font-mono text-[10px] sm:text-xs ${getStatusColor()}`}
+                  >
                     {section.statusText}
                   </span>
                 )}
